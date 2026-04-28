@@ -46,6 +46,9 @@ export const maintenanceApi = {
   getProfiles: () =>
     apiClient.get<MaintenanceProfile[]>('/profiles'),
 
+  getProfileById: (id: string) =>
+    apiClient.get<MaintenanceProfile>(`/profiles/${id}`),
+
   createProfile: (data: CreateProfileDto) =>
     apiClient.post<MaintenanceProfile>('/profiles', data),
 

@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "docker:build": "./scripts/docker-build-push.sh",
+    "docker:push": "./scripts/docker-build-push.sh --push"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

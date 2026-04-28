@@ -1,3 +1,12 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+build
+*.tsbuildinfo
+
 # Logs
 logs
 *.log
@@ -7,18 +16,51 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# dotenv environment variable files
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
 *.local
+!.env.example
 
-# Editor directories and files
+# Test / coverage
+coverage
+.nyc_output
+
+# Caches
+.eslintcache
+.cache
+.parcel-cache
+.vite
+
+# IDE / Editor
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json.example
 .idea
-.DS_Store
+*.swp
+*.swo
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Misc
+\# --- CORE SETTINGS ---.ini
+*.ini
+
+# Devin / agent metadata
+.agent/
+.devin/

@@ -23,4 +23,5 @@ export interface UpdateVehicleDto {
   licensePlate?: string;
   currentOdo?: number;
   purchaseDate?: string;
+  profileId?: string;
 }

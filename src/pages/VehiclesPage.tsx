@@ -122,6 +122,7 @@ export function VehiclesPage() {
           name: formData.name,
           licensePlate: formData.licensePlate,
           purchaseDate: formData.purchaseDate,
+          profileId: formData.profileId || undefined,
         };
         await vehiclesApi.update(editingVehicle.id, updateData);
       } else {
@@ -285,8 +286,7 @@ export function VehiclesPage() {
               value={formData.profileId}
               onChange={(e) => setFormData({ ...formData, profileId: e.target.value })}
               helperText="Bắt buộc chọn profile bảo dưỡng"
-              disabled={!!editingVehicle}
-              error={!editingVehicle && !formData.profileId}
+              error={!formData.profileId}
             >
               {profiles.map((profile) => (
                 <MenuItem key={profile.id} value={profile.id}>
@@ -301,7 +301,7 @@ export function VehiclesPage() {
           <Button
             variant="contained"
             onClick={handleSubmit}
-            disabled={!formData.name || !formData.licensePlate || (!editingVehicle && !formData.profileId)}
+            disabled={!formData.name || !formData.licensePlate || !formData.profileId}
           >
             {editingVehicle ? 'Cập nhật' : 'Thêm'}
           </Button>
